@@ -1,0 +1,55 @@
+# Example configuration files
+example_config.conf
+*example*.conf
+test_*.conf
+
+# Example JSON files
+issueExample.json
+*example*.json
+
+# Output files
+*.txt
+*.csv
+*.json
+!requirements.txt
+!package.json
+
+# Reports
+report*.txt
+report*.json
+report*.csv
+*-report.*
+*_report.*
+platform-report.json
+rules.csv
+rules.json
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+*.backup
+~$*

@@ -1,0 +1,7 @@
+# No external dependencies required
+# Python 3.7+ standard library is sufficient
+
+# For development (optional):
+# - pytest>=7.0.0  # For unit testing
+# - black>=22.0.0  # For code formatting
+# - pylint>=2.12.0 # For code linting
